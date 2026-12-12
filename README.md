@@ -28,3 +28,14 @@ To build it yourself, clone DaedalusIDEA and run
 ## Licence
 
 MIT or Apache-2.0, at your choice.
+
+## Source
+
+Daedalus Embedded & IoT is built from the shared Daedalus platform,
+[DaedalusIDEA](https://github.com/MrWizardTB/DaedalusIDEA), together with the
+other Daedalus IDEs. This repository holds its releases, brand and README;
+the code up to 4.3.1 is in this repository's history (tag `v4.3.1`).
+
+Build it from a DaedalusIDEA checkout:
+
+    cargo run --release -p daedalus-app --no-default-features --features edition-embedded
